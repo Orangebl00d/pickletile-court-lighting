@@ -1,0 +1,8 @@
+.env
+.env.*
+.DS_Store
+*.pdf
+*.csv
+node_modules/
+dist/
+app_structure_llm.txt
